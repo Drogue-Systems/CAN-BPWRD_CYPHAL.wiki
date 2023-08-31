@@ -1,0 +1,1 @@
+This wiki page outlines the steps for adding support for the STM32G491CCU6 used in the CAN-BPWRD development board.
