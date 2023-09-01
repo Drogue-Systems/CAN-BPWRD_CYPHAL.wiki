@@ -23,7 +23,7 @@
 
 ### 1.3 Force PlatformIO to download of stm32-arduino framework
 
-> Next, we have to make a project to force PlatformIO to install the arduino stm32 framework - this project can be deleted as soon as it's created.
+> Next, we have to make a project in order to force PlatformIO to install the arduino stm32 framework - this project can be deleted as soon as it's created.
 
 ![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/05688294-f6a6-4d0e-b6e8-3fdcb7b58b5a)
 
