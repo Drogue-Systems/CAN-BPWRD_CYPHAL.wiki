@@ -1,8 +1,8 @@
-## This wiki page outlines the steps for adding support for the Drogue CAN-BPWRD development board to PlatformIO.
+**This wiki page outlines the steps for adding support for the Drogue CAN-BPWRD development board to PlatformIO.**
 
 ***
 ## Contents
-### Section 1 - installing platformio, stm32 platform and the arduino framework
+> Section 1 - installing platformio, stm32 platform and the arduino framework
 ***
 
 # 1.0 Installing PatformIO and the ST STM32 platform.
