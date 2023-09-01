@@ -1,1 +1,36 @@
-This wiki page outlines the steps for adding support for the STM32G491CCU6 used in the CAN-BPWRD development board.
+## This wiki page outlines the steps for adding support for the Drogue CAN-BPWRD development board to PlatformIO.
+
+***
+## Contents
+### Section 1 - installing platformio, stm32 platform and the arduino framework
+***
+
+# 1.0 Installing PatformIO and the ST STM32 platform.
+
+### 1.1 Install PlatformIO extension
+
+> [PlatformIO](https://platformio.org/) can be installed as an extension to VSCode in the extensions tab.
+
+![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/7a89f395-7e7a-42e7-9a07-26595d1dbb28)
+
+### 1.2 Intsall ST STM32 platform
+
+> Once installed, PlatformIO can be opened, and we can navigate to the Platforms menu, open the embedded tab and search for stm32:
+
+![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/845a692e-7800-48bb-ba8b-b6671111e538)
+
+> Click on the ST STM32 option and install it, this may take some time.
+
+### 1.3 Force PlatformIO to download of stm32-arduino framework
+
+> Next, we have to make a project to force PlatformIO to install the arduino stm32 framework - this project can be deleted as soon as it's created.
+
+![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/05688294-f6a6-4d0e-b6e8-3fdcb7b58b5a)
+
+> in the project wizard, choose any name you like and set the board to any STM32 board, set the framework to arduino and click finish. This may take some time as it will download the arduino-stm32 framework. Once this is complete the project can be deleted.
+
+![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/d374b44d-ef1f-49fc-b621-7843e7343c87)
+
+
+
+
