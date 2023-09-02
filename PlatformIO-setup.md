@@ -29,8 +29,16 @@
 
 > in the project wizard, choose any name you like and set the board to any STM32 board, set the framework to arduino and click finish. This may take some time as it will download the arduino-stm32 framework. Once this is complete the project can be deleted.
 
+> You may notice at this point that the Drogue CAN-BPWRD (or any STM32G491CC) board is not an option here. Follow the steps in section 2 to add.
+
 ![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/d374b44d-ef1f-49fc-b621-7843e7343c87)
 
+---
 
+# 2.0 Adding PlatformIO support for the Drogue board.
+
+> In order to add support for this development board, we need to [add and modify a few files in the PlatformIO core directory](https://docs.platformio.org/en/stable/platforms/creating_board.html#) (core_dir). Each of the required files are provided in this Github Repo under the [PlatformIO_Install](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/tree/main/PlatformIO_Install) folder.
+
+> All of the following changes will occur in the [PlatformIO core_dir](https://docs.platformio.org/en/stable/projectconf/sections/platformio/options/directory/core_dir.html#projectconf-pio-core-dir). 
 
 
