@@ -3,6 +3,8 @@
 ***
 # Contents
 > Section 1 - installing platformio, stm32 platform and the arduino framework
+
+> Section 2 - Adding PlatformIO support for the Drogue board.
 ***
 
 # 1.0 Installing PatformIO and the ST STM32 platform.
@@ -29,7 +31,7 @@
 
 > in the project wizard, choose any name you like and set the board to any STM32 board, set the framework to arduino and click finish. This may take some time as it will download the arduino-stm32 framework. Once this is complete the project can be deleted.
 
-> You may notice at this point that the Drogue CAN-BPWRD (or any STM32G491CC) board is not an option here. Follow the steps in section 2 to add.
+> You may notice at this point that the Drogue CAN-BPWRD (or any STM32G491CC) board is not an option here. For now this isn't a problem, and the steps in section 2 will show how to add it.
 
 ![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/d374b44d-ef1f-49fc-b621-7843e7343c87)
 
@@ -40,5 +42,19 @@
 > In order to add support for this development board, we need to [add and modify a few files in the PlatformIO core directory](https://docs.platformio.org/en/stable/platforms/creating_board.html#) (core_dir). Each of the required files are provided in this Github Repo under the [PlatformIO_Install](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/tree/main/PlatformIO_Install) folder.
 
 > All of the following changes will occur in the [PlatformIO core_dir](https://docs.platformio.org/en/stable/projectconf/sections/platformio/options/directory/core_dir.html#projectconf-pio-core-dir). 
+
+> On Windows this path may look like `C:\Users\[USERNAME]\.platformio`
+
+### 2.1 Adding the board to the ST STM32 platform.
+
+> In the PlatformIO core directory, navigate to `/platforms/ststm32/boards`. In this folder there will be JSON files outlining specificatios and details of different boards. 
+
+![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/99afb023-27cf-4705-8253-eb7a4338253d)
+
+
+> In this Github repo in the folder [PlatofmIO_Install/ststm32_platform_files](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/tree/main/PlatformIO_Install/ststm32_platform_files) folder, a file name `drogue_can_bpwrd_g491cc.json` can be found. 
+
+> Copy the `drogue_can_bpwrd_g491cc.json` JSON file into the `/platforms/ststm32/boards` directory.
+
 
 
