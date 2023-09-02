@@ -39,7 +39,7 @@
 
 # 2.0 Adding PlatformIO support for the Drogue board.
 
-> In order to add support for this development board, we need to [add and modify a few files in the PlatformIO core directory](https://docs.platformio.org/en/stable/platforms/creating_board.html#) (core_dir). Each of the required files are provided in this Github Repo under the [PlatformIO_Install](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/tree/main/PlatformIO_Install) folder.
+> In order to add support for this development board, we need to add and modify a few files in the PlatformIO core directory [1](https://docs.platformio.org/en/stable/platforms/creating_board.html#), [2](https://github.com/stm32duino/Arduino_Core_STM32/wiki/Add-a-new-variant-%28board%29). Each of the required files are provided in this Github Repo under the [PlatformIO_Install](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/tree/main/PlatformIO_Install) folder.
 
 > All of the following changes will occur in the [PlatformIO core_dir](https://docs.platformio.org/en/stable/projectconf/sections/platformio/options/directory/core_dir.html#projectconf-pio-core-dir). 
 
@@ -65,3 +65,35 @@
 > The files found in [`PlatformIO_Install/arduino_framework_files/variants`](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/tree/main/PlatformIO_Install/arduino_framework_files/variants) should all be copied into this folder.
 
 ![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/6d77e3c7-0c62-4c5a-906e-df40eb1e47fe)
+
+---
+#### 2.2.2 Edit CMakeLists.txt - REMOVE THIS
+
+> In the same directory, the newly added CPP file `variant_DROGUE_CAN_BPWRD_G491CC.cpp`, must be added to the CMakeLists.txt file:
+
+![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/8c440515-b3e1-4409-8dab-917a4c25e524)
+---
+
+#### 2.2.3 Add entry to boards.txt declaration
+
+> In the PlatformIO core directory, navigate to `/packages/framework-arduinoststm32/boards.txt`. This file contains the declaration for all of the boards in the arduino framework.
+
+> using a search function find the section for `Generic G4`
+
+![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/5e8a0f42-9e7b-4375-b728-f26f4cbb57f5)
+
+> Copy the contents of the `board-entry.txt` file found in the [PlatformIO_Install/arduino_framework_files](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/tree/main/PlatformIO_Install/arduino_framework_files) folder of this repo and paste it into the `boards.txt` file just before the first generic board entry:
+
+![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/6d48be96-b9e8-42ce-b8f1-46e164292466)
+
+> Save and close the `boards.txt` file
+
+---
+
+### 2.3 Add the board to the PlatofrmIO core
+
+> In the PlatformIO core directory, create a new directory named `boards`
+
+![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/d8059668-5c64-4670-9861-402293b2cc92)
+
+> Into this directory, copy the `drogue_can_bpwrd_g491cc.json` file found in the['PlatofmIO_Install/ststm32_platform_files'](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/tree/main/PlatformIO_Install/ststm32_platform_files) folder in this repo. 
