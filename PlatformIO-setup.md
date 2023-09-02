@@ -21,7 +21,7 @@
 
 > Click on the ST STM32 option and install it, this may take some time.
 
-### 1.3 Force PlatformIO to download of stm32-arduino framework
+### 1.3 Force PlatformIO to download the stm32-arduino framework
 
 > Next, we have to make a project in order to force PlatformIO to install the arduino stm32 framework - this project can be deleted as soon as it's created.
 
