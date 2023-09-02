@@ -97,3 +97,15 @@
 ![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/d8059668-5c64-4670-9861-402293b2cc92)
 
 > Into this directory, copy the `drogue_can_bpwrd_g491cc.json` file found in the['PlatofmIO_Install/ststm32_platform_files'](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/tree/main/PlatformIO_Install/ststm32_platform_files) folder in this repo. 
+
+---
+
+# 3.0 Testing
+
+> Once section 2 is complete, the Drogue CAN-BPWRD board should be available when creating a new project:
+
+![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/bf8b711d-aa45-4b99-8407-ce760def76b9)
+
+> This will generate a project with some basic arduino code. Test building by clicking the tick at the bottom of the screen:
+
+![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/38c42282-bf25-4769-a76d-89f6d2701d2c)
