@@ -47,7 +47,7 @@
 
 ### 2.1 Adding the board to the ST STM32 platform.
 
-> In the PlatformIO core directory, navigate to `/platforms/ststm32/boards`. In this folder there will be JSON files outlining specificatios and details of different boards. 
+> In the PlatformIO core directory, navigate to `/platforms/ststm32/boards`. In this folder there will be several JSON files outlining specifications and details for different boards. 
 
 ![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/99afb023-27cf-4705-8253-eb7a4338253d)
 
