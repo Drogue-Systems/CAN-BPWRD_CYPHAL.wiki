@@ -47,14 +47,21 @@
 
 ### 2.1 Adding the board to the ST STM32 platform.
 
-> In the PlatformIO core directory, navigate to `/platforms/ststm32/boards`. In this folder there will be several JSON files outlining specifications and details for different boards. 
+> In the PlatformIO core directory, navigate to `/platforms/ststm32/boards`. This folder contains JSON files outlining specifications and details for different boards. 
 
-![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/99afb023-27cf-4705-8253-eb7a4338253d)
+> The JSON file for the Drogue CAN-BPWRD board can be found in the ['PlatofmIO_Install/ststm32_platform_files'](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/tree/main/PlatformIO_Install/ststm32_platform_files) folder in this repo, named `drogue_can_bpwrd_g491cc.json`. 
 
+> Copy the `drogue_can_bpwrd_g491cc.json` JSON file into the `/platforms/ststm32/boards` folder.
 
-> In this Github repo in the folder [PlatofmIO_Install/ststm32_platform_files](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/tree/main/PlatformIO_Install/ststm32_platform_files) folder, a file name `drogue_can_bpwrd_g491cc.json` can be found. 
-
-> Copy the `drogue_can_bpwrd_g491cc.json` JSON file into the `/platforms/ststm32/boards` directory.
-
+![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/b8f822fe-83cd-434b-8775-ea48a8226087)
 
 
+### 2.2 Adding the board to the stm32-arduino framework
+
+#### 2.2.1 Adding Variant Files
+
+> In the PlatformIO core directory, navigate to `/packages/framework-arduinoststm32/variants/STM32G4xx/G491C(C-E)U_G4A1CEU`. This folder contains informaiton specific to boards using the STM32G491C series MCU's.
+
+> The files found in [`PlatformIO_Install/arduino_framework_files/variants`](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/tree/main/PlatformIO_Install/arduino_framework_files/variants) should all be copied into this folder.
+
+![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/6d77e3c7-0c62-4c5a-906e-df40eb1e47fe)
