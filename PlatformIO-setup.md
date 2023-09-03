@@ -100,6 +100,17 @@
 
 ---
 
+### 2.4 Edit the default HSE clock speed
+
+> In the PlatformIO core directory, navigate to `packages/framework-arduinoststm32/system/STM32G4XX` and open the file name `stm32g4xx_hal_conf_default.h`
+
+> Find the line which reads `#define HSE_VALUE` and set the value in brackets to `8000000UL`. This lets the framework know that the Drogue CAN-BPWRD board has an 8MHz external oscillator instead of a 24MHz one. Without this change the board would run at 1/3 the target speed.
+
+![image](https://github.com/Drogue-Systems/CAN-BPWRD_CYPHAL/assets/33493680/2fd96c26-b9c7-4075-8b80-014ea8f736de)
+
+---
+
+
 # 3.0 Testing
 
 > Once section 2 is complete, the Drogue CAN-BPWRD board should be available when creating a new project:
