@@ -5,6 +5,8 @@
 > Section 1 - installing platformio, stm32 platform and the arduino framework
 
 > Section 2 - Adding PlatformIO support for the Drogue board.
+
+> Section 3 - Test and Varify the install
 ***
 
 # 1.0 Installing PatformIO and the ST STM32 platform.
